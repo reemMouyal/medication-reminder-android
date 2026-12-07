@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">תזכורת תרופות</string>
+    <string name="notification_channel">תזכורות תרופות</string>
+    <string name="notification_generic">הגיע הזמן לבדוק את התזכורת</string>
+</resources>
